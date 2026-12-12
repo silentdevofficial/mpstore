@@ -43,5 +43,23 @@ export const mpApps = [
     size: "3.10MB",
     downloadLink: "https://oniboardmkct.vercel.app/",
     image: "/images/oniboard.png"
+  },
+  {
+    id: 6,
+    name: "Yozara",
+    description: "Exploring the mysteries of the universe, one star at a time. ✨🌙Discover the beauty of the night sky with Yozara. 🔭",
+    version: "1.0.0",
+    size: "1.76MB",
+    downloadLink: "https://mkctyozara.vercel.app/",
+    image: "/images/yozara.png"
+  },
+  {
+    id: 7,
+    name: "Genix Recovery",
+    description: "Lost files, new possibilities. 🔍Recover what matters with Genix Recovery. Your data, one step closer. ✨",
+    version: "1.0.0",
+    size: "1.23MB",
+    downloadLink: "https://genixrecovery.vercel.app/",
+    image: "/images/genixrecover.png"
   }
 ];
